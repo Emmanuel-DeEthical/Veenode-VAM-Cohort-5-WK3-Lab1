@@ -47,10 +47,10 @@ Offline evidence lab notes for **Week 3 · Lab 1: Plan an Authorised Assessment*
 
 ## Repository Contents
 
-* `README.md` — Lab overview, scope tables, escalation rules, and completion proof[cite: 2, 3, 4, 7, 8, 9]
-* `worksheet.md` — Lab worksheet template and structured reasoning notes[cite: 3, 6]
-* `README.txt`, `scope.txt`, `decision.txt`, `routes.csv`, `services.csv`, `SHA256SUMS.txt` — Supplied offline lab evidence files[cite: 2, 3, 4, 5, 7, 8]
-* `evidence/proof-80-80.png` — Lab completion screenshot[cite: 9]
+* `README.md` — Lab overview, scope summary, escalation rules, and completion proof[cite: 1, 2, 3, 5, 6, 7, 8]
+* `evidence/proof-80-80.png` — Lab completion screenshot (80/80 passed, Gold medal)[cite: 8]
+
+*Note: The offline lab bundle (`README.txt`, `scope.txt`, `decision.txt`, `routes.csv`, `services.csv`, `worksheet.md`, `SHA256SUMS.txt`) was kept local and not committed to this repository[cite: 1, 2, 3, 4, 5, 7].*
 
 ## Verification
 
